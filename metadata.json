@@ -1,0 +1,6 @@
+{
+  "name": "VYBE MUSIC",
+  "description": "Your Music. Your Mood. Your Vibe. A modern dark-themed music streaming application with live audio playback, playlists, favorites, and search.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
